@@ -1,0 +1,71 @@
+{
+    "system": {
+        "name": "Enterprise Camera System",
+        "version": "1.0.0",
+        "debug": false,
+        "max_cameras": 10,
+        "frame_rate": 30,
+        "recording_enabled": true,
+        "recording_path": "recordings",
+        "snapshot_path": "snapshots"
+    },
+    "cameras": {
+        "auto_discovery": true,
+        "ip_camera_scan": true,
+        "rtsp_timeout": 10,
+        "reconnect_attempts": 3,
+        "quality": "high"
+    },
+    "motion_detection": {
+        "enabled": true,
+        "sensitivity": 0.3,
+        "min_area": 500,
+        "recording_duration": 30,
+        "alert_cooldown": 60
+    },
+    "ai_analytics": {
+        "enabled": true,
+        "object_detection": true,
+        "face_recognition": true,
+        "behavior_analysis": true,
+        "model_type": "yolo"
+    },
+    "cloud_integration": {
+        "enabled": false,
+        "auto_upload": true,
+        "storage_providers": [
+            "aws",
+            "gcp"
+        ],
+        "analytics_providers": [
+            "google_vision"
+        ]
+    },
+    "business_intelligence": {
+        "enabled": true,
+        "real_time_analytics": true,
+        "daily_reports": true,
+        "weekly_reports": true,
+        "dashboard_refresh": 30
+    },
+    "web_server": {
+        "enabled": true,
+        "host": "0.0.0.0",
+        "port": 5000,
+        "ssl_enabled": false,
+        "authentication": true,
+        "session_timeout": 3600
+    },
+    "security": {
+        "encryption_enabled": true,
+        "audit_logging": true,
+        "intrusion_detection": true,
+        "alert_notifications": true
+    },
+    "notifications": {
+        "email_enabled": false,
+        "sms_enabled": false,
+        "webhook_enabled": true,
+        "push_notifications": false
+    }
+}

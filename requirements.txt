@@ -1,0 +1,86 @@
+# Core dependencies for Camera Access System
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Web framework and real-time communication
+flask>=2.3.0
+flask-socketio>=5.3.0
+werkzeug>=2.3.0
+
+# Network and HTTP requests
+requests>=2.31.0
+urllib3>=2.0.0
+
+# Security and encryption
+cryptography>=41.0.0
+bcrypt>=4.0.0
+
+# System monitoring and performance
+psutil>=5.9.0
+
+# Data analysis and visualization
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Image processing
+pillow>=10.0.0
+
+# Real-time communication
+python-socketio>=5.8.0
+eventlet>=0.33.0
+
+# Configuration management
+configparser  # Built into Python
+
+# Optional dependencies for extended functionality
+# Uncomment as needed:
+
+# For advanced image processing
+# pillow>=10.0.0
+
+# For configuration management with YAML
+# pyyaml>=6.0
+
+# For database integration
+# sqlite3  # Built into Python
+# sqlalchemy>=2.0.0
+
+# For alternative web framework (FastAPI)
+# fastapi>=0.100.0
+# uvicorn>=0.23.0
+
+# For email notifications
+# smtplib  # Built into Python
+
+# For advanced networking
+python-nmap>=0.7.1
+
+# For ONVIF camera support
+# onvif-zeep>=0.2.12
+
+# For cloud storage integration
+# boto3>=1.28.0  # AWS S3
+# google-cloud-storage>=2.10.0  # Google Cloud
+
+# For advanced motion detection
+# scikit-image>=0.21.0
+# scipy>=1.11.0
+
+# For machine learning features
+# tensorflow>=2.13.0
+# torch>=2.0.0
+
+# For video encoding/decoding
+# ffmpeg-python>=0.2.0
+
+# For GUI applications (alternative to OpenCV windows)
+# tkinter  # Built into Python
+# PyQt5>=5.15.0
+
+# For mobile push notifications
+# pyfcm>=1.5.4
+
+# For webhook integrations
+# discord-webhook>=1.3.0
+# slack-sdk>=3.21.0

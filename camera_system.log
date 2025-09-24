@@ -1,0 +1,5 @@
+2025-09-24 14:03:57,105 - INFO - Initializing Enterprise Camera System...
+2025-09-24 14:03:57,109 - INFO - Created default configuration: config/enterprise_config.json
+2025-09-24 14:03:57,110 - ERROR - Configuration loading failed: name 'ConfigManager' is not defined
+2025-09-24 14:03:57,112 - ERROR - System initialization failed: name 'ConfigManager' is not defined
+2025-09-24 14:03:57,112 - ERROR - System error: name 'ConfigManager' is not defined
